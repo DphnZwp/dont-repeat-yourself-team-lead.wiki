@@ -1,4 +1,3 @@
-# Coding the Curbs styleguide
 Het is de taak van de eerste jaars om gezamelijk een styleguide te maken. De user story die hierbij hoort was de 
 
 ## Standups
