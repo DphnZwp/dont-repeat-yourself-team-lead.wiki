@@ -11,3 +11,6 @@ Ik en Nandita hebben feedback gegeven op de style guide gegeven. Ik had bijvoorb
 ## Eindpresentatie
 Alleen vier eerste jaars waren gekomen. Dit was erg jammer, want het is handig om advies op het onafgemaakte werk te krijgen. De feedback van de opdrachtgever was grotendeels positief. Een van de punten was dat de style guide meer consistent kan worden door een algemene margin aan te houden. Ook vond de opdrachtgever het jammer dat niet alle eerste jaars er waren, omdat hij meer uitleg wou over sommige onderdelen van de style guide.
 
+## Feedback met Yasser
+
+## 
